@@ -1,0 +1,13 @@
+env/
+__pycache__/
+*.py[cod]
+
+# Large model binaries are downloaded locally and are not stored in GitHub.
+models/*.onnx
+models/*.onnx.data
+
+# Local runtime and editor files.
+.pytest_cache/
+.venv/
+.env
+.vscode/

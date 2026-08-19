@@ -1,0 +1,33 @@
+# Phi-4 Mini Assistant Project Dependencies
+# Python 3.13
+# CUDA 12.x / cuDNN 9.x
+
+# ============================================================================
+# Core ONNX Runtime & Model Inference
+# ============================================================================
+
+# ONNX Runtime GPU — CUDA-enabled inference engine
+onnxruntime-gpu[cuda,cudnn]==1.26.0
+
+# ONNX Runtime GenAI — high-level text generation API
+onnxruntime-genai-cuda==0.15.2
+
+# Numerical computing
+numpy>=2.0
+
+# ============================================================================
+# Background Assistant Server
+# ============================================================================
+
+fastapi>=0.104.0
+uvicorn>=0.24.0
+requests>=2.31.0
+
+# ============================================================================
+# Optional: Development & Testing
+# ============================================================================
+
+# pytest>=7.0
+# black>=23.0
+# pylint>=3.0
+# autopep8>=2.0
